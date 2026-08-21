@@ -1,4 +1,4 @@
-# AcidoCardioSim2
+# AcidoCardioSim
 
 Electrophysiology simulations of a cardiac atrial cell (Maleckar model) with acidosis modulation (pH variation) affecting ionic currents and action potential dynamics. The project is designed to study transient and steady-state behavior of state variables, currents, conductances, and AP metrics under healthy and acidotic conditions.
 
